@@ -160,7 +160,7 @@ chart_fil = (alt.Chart(tabla_ret_largo_filtrado_carr)
 
 
 chart_fil_2 = (alt.Chart(tabla_tit_agrupada_carr)
-             .mark_area(size = 2.5)
+             .mark_bar(size = 2.5)
              #.mark_line(size = 2.5)
              .encode(
     x="ANHO_ING:O",
