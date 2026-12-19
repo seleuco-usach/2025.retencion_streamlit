@@ -163,9 +163,8 @@ chart_fil_2 = (alt.Chart(tabla_tit_agrupada_carr)
              .mark_area(size = 2.5)
              #.mark_line(size = 2.5)
              .encode(
-    x="anho_op_arriba:O",
-    y=alt.Y("tasa:Q", title = "Titulacion"),
-    color="variable:N"
+    x="ANHO_ING:O",
+    y=alt.Y("tasa:Q", title = "Titulacion")
 ))
 with tab2:
     st.altair_chart(chart_fil, use_container_width=True)
